@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    max-width: 500px;
+    margin: 1rem;
+    border: 1px solid white;
+    box-shadow: 2rem;
+    padding: 1rem;
+    background-color: blanchedalmond;
+    color:brown ;
+}
+
+input, textarea, select, button{
+    padding: .75rem;
+    width: 350px; 
+}
+
+button{
+    display: block;
+    background-color:brown;
+    color: blanchedalmond;
+    margin: 0;
+    border-radius: .75rem;
+    border: 1px solid white;
+    width: 350px;
+    
+}
+
+form{
+    background-color:#ffebcd8a ;
+    color: brown;
+}
+
+
+h1{
+    margin: .5rem;
+}
+
+.box{
+    margin: 1rem;
+    border: 1px ;
+    padding:1rem;
+}
+
+code{
+    display: block;
+    background-color:brown;
+    color: blanchedalmond;
+    margin: 0;
+    border-radius: .5rem;
+    border: 1px solid white
+    
+    
+}
+
+.quiz-item{
+    border: none;
+
+}

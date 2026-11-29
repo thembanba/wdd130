@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Quiz Form</title>
+    <link rel="stylesheet" href="styles/quiz.css">
+</head>
+<body>
+    <main class="box">
+        <h1>🖥️ Basic HTML and CSS Quiz</h1>
+        <form class="box">
+            <div class="quiz-item box">
+                <label for="q1">1.What is the name of the application that we use for writing our codes for both Web Design and Programming? </label>
+                <input type="text" id="q1" name="q1">
+            </div>
+            <div class="quiz-item box">
+                <label for="q2">2.Outline the steps taken when writing a user defined function. Give an example for each step. </label>
+                <textarea id="q2" name="q2"></textarea>
+            </div>
+            <div class="quiz-item box">
+                <label for="q3">3.I am used for photographs and complex images. I use a compression that loses some information but reduce file size. WHO AM I? </label>
+                <select id="q3" name="q3">
+                    <option value="selected disabled">Choose one...</option>
+                    <option value="a">A. SVG </option>
+                    <option value="b">B. WEBP </option>
+                    <option value="c">C.JPEG/JPG </option>
+                    <option value="d">D. GIF</option> 
+
+                </select>
+            </div>
+            <div class="quiz-item box">
+                <label for="q4">4.What is the bottom margin given this declaration? <code class="box" >margin:10px 5px 10px;</code> </label>
+                <input type="number" id="q4" name="q4">
+            </div>
+
+            <button class="box" type="submit">SUBMIT QUIZ</button>
+            
+
+        </form>
+    </main>
+    
+</body>
+</html>
