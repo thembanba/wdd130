@@ -334,26 +334,7 @@ socialmedia{
     border-radius: 5px;
     resize: vertical;
 }
-.contact-form fieldset label{
-    display: block;
-    white-space: nowrap;
-}
 
-.purpose-fieldset{
-    display: flex !important;
-    flex-direction: row !important;
-    justify-content: flex-start;
-    gap: 1rem;
-    align-items: center;
-    border: none;
-    padding: 0;
-    margin: .5rem;
-}
-.purpose-options{
-    display: flex;
-    flex-direction: column;
-    gap: .4rem;
-}
 
 
 .employees{
